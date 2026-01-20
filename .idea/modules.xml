@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/aplicacion_nueve.iml" filepath="$PROJECT_DIR$/aplicacion_nueve.iml" />
-      <module fileurl="file://$PROJECT_DIR$/android/aplicacion_nueve_android.iml" filepath="$PROJECT_DIR$/android/aplicacion_nueve_android.iml" />
-    </modules>
-  </component>
-</project>
